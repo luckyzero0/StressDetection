@@ -1,0 +1,18 @@
+--Experiment
+SequenceOrder(a):[4,0,1,6,3,0,2,6,3,0,1,6,3,0,2,6]
+Controller(i):1	
+--Model Creation
+PCA(i):2
+Classifier(a):['NB']
+pp_pickleName(s) = nb.pickle
+WindowSize(i):128
+--Preprocessing
+WindowSize(i):128
+pp_pickleName(s) = pp.pickle
+--TestingModel
+PCA(i):2
+models(a):['LDA']
+pp_pickleName(s) = nb.pickle
+--Demo
+SequenceOrder(a):[4]
+Controller(i):1
